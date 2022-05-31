@@ -1,4 +1,5 @@
 # Installation
+To get started with **ShapeShift**, install the core library via `Maven` or `Gradle`:  
 
 ## Maven
 ```xml
